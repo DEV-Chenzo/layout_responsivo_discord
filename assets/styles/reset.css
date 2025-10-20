@@ -1,0 +1,38 @@
+@charset "UTF-8";
+
+@import url("https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --font-principal: "Luckiest Guy", cursive;
+  --font-secondary: "Roboto", sans-serif;
+  --color-principal: #23272a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-secondary);
+  color: var(--color-principal);
+  text-decoration: none;
+}
+
+h1 {
+  font-family: var(--font-principal);
+}
+
+footer,
+.btn-secondary {
+  background-color: var(--color-principal);
+}
+
+.baixar {
+  color: var(--color-principal);
+}
+.navegador {
+  color: white;
+}
+
+img {
+  max-width: 100%;
+}
